@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778169810676",
+    "project_id": "lab4-contacts",
+    "storage_bucket": "lab4-contacts.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778169810676:android:9c91ca8973b25c329768a1",
+        "android_client_info": {
+          "package_name": "com.example.tienphuocsang_2224802010564_lab4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDP_RH_rjafOQnm2VPgXEYF31tWmIitmik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
